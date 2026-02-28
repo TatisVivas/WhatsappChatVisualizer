@@ -1,0 +1,6 @@
+[28/02/2025, 10:15:33] María: Hola! ¿Cómo estás?
+[28/02/2025, 10:16:01] Juan: Muy bien, gracias. ¿Tú?
+[28/02/2025, 10:16:45] María: Bien también. ¿Vamos al cine esta noche?
+[28/02/2025, 10:17:12] Juan: Claro, me parece bien. ¿A qué hora?
+[28/02/2025, 10:17:50] María: A las 7. Te paso la dirección del centro comercial.
+[28/02/2025, 10:18:02] Juan: Perfecto, nos vemos ahí 👍
