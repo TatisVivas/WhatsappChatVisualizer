@@ -21,7 +21,9 @@ function formatDateLabel(dateStr: string): string {
   const parts = dateStr.split('/')
   if (parts.length !== 3) return dateStr
   const [d, m, y] = parts
-  const month = MESES[parseInt(m, 10) - 1]
+  const monthIndex = parseInt(m, 10) - 1
+  const month = MESES[monthIndex]
+  if (!month) return dateStr
   const year = y.length === 2 ? `20${y}` : y
   return `${parseInt(d, 10)} de ${month} de ${year}`
 }

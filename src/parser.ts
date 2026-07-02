@@ -1,6 +1,6 @@
 /**
  * Parsea un .txt exportado de WhatsApp.
- * Acepta formato: [DD/MM/AA, H:MM:SS a.m.|p.m.] Nombre: mensaje
+ * Acepta formato: [DD/MM/AA, H:MM:SS a.m.|p.m.|AM|PM] Nombre: mensaje
  * Con o sin carácter Unicode ‎ (U+200E) al inicio de la línea.
  * Líneas sin fecha se unen al mensaje anterior.
  */
@@ -12,8 +12,8 @@ export interface ChatMessage {
   text: string
 }
 
-// Hora opcional con a.m./p.m.; línea puede empezar con espacio o U+200E
-const LINE_REGEX = /^[\s\u200E]*\[(\d{1,2}\/\d{1,2}\/\d{2,4}),\s*(\d{1,2}:\d{2}(?::\d{2})?\s*(?:a\.m\.|p\.m\.)?)\]\s*([^:]+):\s*(.*)$/
+// Hora opcional con a.m./p.m. o AM/PM; línea puede empezar con espacio o U+200E
+const LINE_REGEX = /^[\s\u200E]*\[(\d{1,2}\/\d{1,2}\/\d{2,4}),\s*(\d{1,2}:\d{2}(?::\d{2})?(?:\s*[ap]\.?\s*m\.?)?)\]\s*([^:]+):\s*(.*)$/i
 
 function clean(s: string): string {
   return s.replace(/\u200E/g, '').trim()
